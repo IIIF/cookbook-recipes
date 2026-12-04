@@ -1,0 +1,14 @@
+{
+  "@context": [
+    "http://iiif.io/api/auth/2/context.json",
+    "http://iiif.io/api/presentation/4/context.json"
+  ],
+  "id": "{{ id.url }}",
+  "type": "Manifest",
+  "label": { "en": ["IIIF Auth 2.0 Filtering Out Automated Requests"] },
+  "summary": { "en": ["People should be able to get through but not bots"] },
+  "items": [
+    {
+    }
+  ]
+}
