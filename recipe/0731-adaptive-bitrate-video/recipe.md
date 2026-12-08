@@ -11,18 +11,23 @@ turn list several bitrate and resolution renditions of the same content. This al
 them automatically as network conditions change, while the individual rendition playlists can also be served and linked
 to on their own.
 
-To reference HLS content in a Manifest, the body of the painting Annotation is a `Choice`, with each item in its `items`
-list being one HLS playlist as an `.m3u8` file. Each option has a `type` of "Video" and a `label` identifying the quality 
+To reference HLS content in a Manifest, the body of the painting Annotation is a `Choice`. A `Choice` offers several 
+alternative resources for the same content: a viewer presents one of them at a time and can let the user switch between 
+them. Here, each item in the `Choice`'s `items` list is one HLS playlist as an `.m3u8` file. Each option has a `type` of "Video" and a `label` identifying the quality 
 of the rendition (e.g., "auto", "high", "medium", "low").
 
-The "auto" option points at the multivariant playlist, so a viewer choosing it (or defaulting to it) still gets 
-adaptive bitrate switching handled by its own HLS engine. The remaining options each point at a single-rendition 
-playlist. Selecting one of these locks playback to that quality rather than letting the viewer renegotiate mid-stream.
+The order of the items matters. A viewer treats the first item in a `Choice` as the default, so the "auto" option is 
+listed first. It points at the multivariant playlist, so playback that starts without any action from the user gets 
+adaptive bitrate switching handled by the viewer's own HLS engine, which picks the quality best suited to the user's 
+network conditions. The remaining options are included to give the user a manual choice of which version to play. Each 
+points at a single-rendition playlist, and selecting one locks playback to that quality rather than letting the viewer 
+renegotiate mid-stream.
+
 The Manifest does not need to, and should not, expose the individual HLS media segments.
 
 Each item in the `Choice` must carry its own `format` of "application/vnd.apple.mpegurl" so that a viewer knows to hand 
-that option to an HLS engine; see [Serving HLS Video Files][0257] for the valid HLS media types and why viewers should not 
-rely on file extensions or server headers. Multivariant and single-rendition playlists share the same media type, so 
+that option to an HLS engine. See [Serving HLS Video Files][0257] for the valid HLS media types and why viewers should 
+not  rely on file extensions or server headers. Multivariant and single-rendition playlists share the same media type, so 
 `format` alone does not tell a viewer which option is adaptive. The `label` is what tells a user that "auto" will switch 
 between renditions while the others stay at a fixed quality.
 
@@ -32,10 +37,8 @@ requests (CORS) must be enabled on all of these resources, not only on the one i
 resolves correctly can still fail to play if CORS is misconfigured on any playlist or segment.
 
 Even though the video itself is delivered in segments, an associated caption or subtitle file does not need to be 
-segmented to match. If the HLS playlist already includes segmented WebVTT subtitle renditions, those are part of the 
-HLS stream and are not described in the Manifest; whether they are displayed depends on the viewer's HLS engine. To 
-make captions or subtitles available through the Manifest, reference a single WebVTT resource via a `supplementing` 
-Annotation on the Canvas, as in [Using Caption Files with Video Content][0219].
+segmented to match. To make captions or subtitles available through the Manifest, reference a single WebVTT resource via
+a `supplementing` Annotation on the Canvas, as in [Using Caption Files with Video Content][0219].
 
 ## Restrictions
 
