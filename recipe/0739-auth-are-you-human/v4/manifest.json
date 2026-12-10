@@ -6,9 +6,96 @@
   "id": "{{ id.url }}",
   "type": "Manifest",
   "label": { "en": ["IIIF Auth 2.0 Filtering Out Automated Requests"] },
-  "summary": { "en": ["People should be able to get through but not bots"] },
+  "summary": { "en": ["A manifest simulating a structure using IIIF Auth to allow people to get through but not bots"] },
+  "services": [
+    {
+      "id": "{{ id.url }}",
+      "type": "AuthAccessService2",
+      "profile": "external",
+      "label": {"en":["Available to humans only"]},
+      "service": [
+        {
+          "id": "https://dlcs.digirati.io/auth/v2/access/7/token",
+          "type": "AuthAccessTokenService2",
+          "errorHeading": {"en":["Not available at your location"]},
+          "errorNote": {"en":["Only available to humans"]}
+        }
+      ],
+      "heading": {"en":["Human-only access"]},
+      "note": {
+        "en": [
+          "Viewing this is only allowed for manual access, not bot access"
+        ]
+      }
+    }
+  ],
   "items": [
     {
-    }
+      "id": "{{ id.path }}/canvas/p1",
+      "type": "Canvas",
+      "label":  { "en": [ "Göttingen, during the IIIF Annual Conference 2019" ] },
+      "height": 3024,
+      "width": 4032,
+      "metadata": [
+        {
+          "label": {"none":["Roles"]},
+          "value": {
+            "none": [
+              "https://api.dlcs.digirati.io/customers/7/roles/clickthrough,https://api.dlcs.io/customers/7/roles/ip:vpn"
+            ]
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "{{ id.path }}/page/p1/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "{{ id.path }}/annotation/p0001-image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif.io/api/image/3.0/example/reference/918ecd18c2592080851777620de9bcb5-gottingen/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3024,
+                "width": 4032,
+                "service": [
+                  {
+										"id": "https://iiif.io/api/image/3.0/example/reference/918ecd18c2592080851777620de9bcb5-gottingen",
+										"profile": "level1",
+										"type": "ImageService3",
+                    "service": [
+                      {
+                        "id": "https://dlcs.digirati.io/auth/v2/probe/7/1/1342_clickdigi",
+                        "type": "AuthProbeService2",
+                        "service": [
+                          {
+                            "id": "https://dlcs.digirati.io/auth/v2/access/7/vpn",
+                            "type": "AuthAccessService2"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "https://dlcs.digirati.io/auth/v2/probe/7/1/1342_clickdigi",
+                    "type": "AuthProbeService2",
+                    "service": [
+                      {
+                        "id": "https://dlcs.digirati.io/auth/v2/access/7/vpn",
+                        "type": "AuthAccessService2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "target": "{{ id.path }}/canvas/p1"
+            }
+          ]
+        }
+      ]
+    }    
   ]
 }
