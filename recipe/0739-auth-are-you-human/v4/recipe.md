@@ -6,9 +6,11 @@ You would like to put a gate up in front of your content to allow access only to
 
 Similar to Cloudflare or Anubis
 
+Uses [IIIF Authorization Flow 2.0](https://iiif.io/api/auth/2.0/)
+
 ## Example
 
-This example shows a gate in front of an image used frequently in Cookbook recipes, from the annual conference in Göttingen, Germany, in 2018.
+This example shows a gate in front of an image used frequently in Cookbook recipes, from the annual conference in Göttingen, Germany, in 2019.
 
 Both people-driven and computationally automated requests encounter [the auth mechanism] that must be acknowledged to proceed. Clearing [the mechanism] allows access to the resource. Failing [the mechanism] stalls the request with a rejection message.
 
