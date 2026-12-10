@@ -97,6 +97,8 @@
 
 [0608-4]: {{ site.cookbook_url | absolute_url }}/recipe/0608-mvm-3d/#version-4 "Simplest Manifest - 3D model"
 
+[0739-4]: {{ site.cookbook_url | absolute_url }}/recipe/0739-auth-are-you-human/#version-4 "IIIF Auth 2.0 Filtering Out Automated Requests"
+
 [cookbook-process]: {{site.cookbook_url | absolute_url }}/recipe
 
 [trc]: {{ site.root_url | absolute_url }}/community/trc/
