@@ -1,16 +1,13 @@
 ---
-title: Simplest Manifest - Single 3D Model
-id: 608
+title: IIIF Auth 2.0 Filtering Out Automated Requests
+id: 739
 layout: recipe
 tags: [presentation]
-summary: "The simplest viable manifest for 3D content. If all you have for an object is one model on the web and a label, this pattern turns it into a IIIF Presentation resource."
+summary: "People should be able to get through but not bots."
 v4-viewers:  
- - Voyager
- - Kompakkt
- - Clover
 topic: 
  - basic
- - 3d
+ - auth
 top_tabs:
   - label: Version 4
     content: "{% capture my_include %}{%- include_relative v4/recipe.md version='4' -%}{% endcapture %}{{ my_include | markdownify }}"
