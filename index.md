@@ -154,5 +154,10 @@ Recipes using [Content State API](https://iiif.io/api/content-state/1.0/)
 * Locating an Item in Place and Time ([version 3][0318])
 
 
+## Security with IIIF Auth
+
+* IIIF Auth 2.0 Filtering Out Automated Requests ([version 4][0739-4])
+
+
 {% include acronyms.md %}
 {% include links.md %}
