@@ -22,7 +22,7 @@ MP3 or MP4, so a viewer needs to know ahead of time that the resource is HLS in 
 rather than to a plain `<audio>` element. Viewers should not have to rely on the `.m3u8` file extension or on the 
 `Content-Type` header returned by the server, which is often missing or generic (e.g., "text/plain" or 
 "application/octet-stream"). Publishers should use "application/vnd.apple.mpegurl", the IANA-registered media type 
-for HLS playlists defined in [RFC 8216][rfc8216]. The same `format` is used for video and audio streams; the `type` 
+for HLS playlists defined in [RFC 8216][rfc8216]. The same `format` is used for video and audio streams. The `type` 
 of the body is what tells the viewer this is audio.
 
 RFC 8216 also lists "audio/mpegurl" for compatibility with older software. Despite its name, it is not specific to 
@@ -45,8 +45,9 @@ Manifest.
 
 ## Restrictions
 
-Not all browsers support HLS natively. Viewers running in those browsers need a JavaScript-based HLS engine. A viewer 
-with no HLS support will be unable to play the audio even though the Manifest itself is valid.
+Not all browsers support HLS natively (see [Can I use: HTTP Live Streaming][caniuse-hls] for current support). Viewers 
+running in browsers without native support need a JavaScript-based HLS engine. A viewer with no HLS support will be 
+unable to play the audio even though the Manifest itself is valid.
 
 ## Example
 
@@ -59,7 +60,6 @@ MP3 in [Scholarly Annotation of a Poetry Reading][0103], here instead served as 
 
 ## Related Recipes
 
-* [Simplest Manifest - Audio][0002-4]
 * [Serving HLS Video Files][0257-4]
 * [Adaptive Bitrate Video][0731]
 * [Transcripts, Captions, and Subtitles - General Considerations][0231]
@@ -68,3 +68,4 @@ MP3 in [Scholarly Annotation of a Poetry Reading][0103], here instead served as 
 {% include links.md %}
 
 [rfc8216]: https://www.rfc-editor.org/rfc/rfc8216#section-4 "RFC 8216: HTTP Live Streaming"
+[caniuse-hls]: https://caniuse.com/http-live-streaming "Can I use: HTTP Live Streaming (HLS)"
