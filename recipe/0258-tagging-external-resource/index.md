@@ -9,6 +9,7 @@ viewers:
  - Glycerine Viewer
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic: annotation
 code:
  - iiif-prezi3

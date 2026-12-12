@@ -10,6 +10,7 @@ viewers:
  - Clover
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic:
  - AV
  - property

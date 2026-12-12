@@ -10,6 +10,7 @@ viewers:
  - Glycerine Viewer
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic: property
 property: thumbnail
 ---

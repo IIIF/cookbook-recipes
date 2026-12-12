@@ -5,6 +5,7 @@ layout: recipe
 tags: annotation
 summary: "Overlaying (painting) text on top of an image resource"
 viewers:
+ - Daedalus
 topic:
  - realWorldObject
 ---

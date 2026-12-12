@@ -14,6 +14,7 @@ viewers:
  - Curation
  - TIFY
  - Triiiceratops
+ - Daedalus
 topic: basic
 property: label, summary, metadata, requiredStatement
 code:

@@ -12,6 +12,7 @@ viewers:
  - Theseus
  - liiive
  - Triiiceratops
+ - Daedalus
 topic: annotation
 code:
  - iiif-prezi3

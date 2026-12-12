@@ -7,6 +7,7 @@ summary: "Annotate a single image or layer when more than one image is present o
 viewers:
   - Clover
   - Theseus
+  - Daedalus
 topic: annotation
 ---
 

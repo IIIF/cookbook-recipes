@@ -14,6 +14,7 @@ viewers:
  - Curation
  - TIFY
  - Triiiceratops
+ - Daedalus
 topic:
  - image
  - basic

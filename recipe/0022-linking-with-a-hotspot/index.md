@@ -7,6 +7,7 @@ summary: "Link a portion of a Canvas to another resource. "
 viewers:
   - Clover
   - Theseus
+  - Daedalus
 topic: annotation
 code:
 ---

@@ -12,7 +12,8 @@ viewers:
  - Glycerine Viewer
  - Theseus
  - TIFY
- - Triiiceratops
+ - Triiiceratops 
+ - Daedalus
 topic:
  - basic
 ---

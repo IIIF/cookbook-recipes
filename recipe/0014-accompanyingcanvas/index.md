@@ -9,6 +9,7 @@ viewers:
  - Aviary
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic:
  - property
  - AV

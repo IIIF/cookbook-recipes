@@ -12,6 +12,7 @@ viewers:
  - Glycerine Viewer
  - TIFY
  - Triiiceratops
+ - Daedalus
 topic:
  - structure
 ---

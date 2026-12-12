@@ -7,6 +7,7 @@ summary: "Providing a transcript file to to be rendered alongside an audio or vi
 v4-viewers:
  - Clover
  - Triiiceratops
+ - Daedalus
 topic: AV
 top_tabs:
   - label: Version 4

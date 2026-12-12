@@ -10,6 +10,7 @@ viewers:
  - Navplace Viewer
  - Theseus
  - Curation
+ - Daedalus
 ---
 
 ### Use Case

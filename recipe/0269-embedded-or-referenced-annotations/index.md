@@ -13,6 +13,7 @@ viewers:
  - Theseus
  - TIFY
  - Triiiceratops
+ - Daedalus
 ---
 
 ## Use Case

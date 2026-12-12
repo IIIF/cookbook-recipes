@@ -13,6 +13,7 @@ viewers:
  - Theseus
  - TIFY
  - Triiiceratops
+ - Daedalus
 code:
  - iiif-prezi3
 topic: property

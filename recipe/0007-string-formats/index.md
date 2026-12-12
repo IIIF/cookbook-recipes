@@ -15,6 +15,7 @@ viewers:
  - liiive
  - TIFY
  - Triiiceratops
+ - Daedalus
 topic: property
 property: label, summary, metadata, requiredStatement
 code:

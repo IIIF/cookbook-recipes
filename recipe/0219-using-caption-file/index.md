@@ -11,11 +11,13 @@ viewers:
  - Theseus
  - TIFY
  - Triiiceratops
+ - Daedalus
 v4-viewers:
  - Clover
  - Aviary
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic: AV
 
 top_tabs:

@@ -10,6 +10,7 @@ viewers:
  - Clover
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic: property
 property: navDate
 code:

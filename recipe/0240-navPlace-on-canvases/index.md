@@ -9,6 +9,7 @@ viewers:
  - Clover
  - Navplace Viewer
  - Theseus
+ - Daedalus
 code:
  - iiif-prezi3
 ---

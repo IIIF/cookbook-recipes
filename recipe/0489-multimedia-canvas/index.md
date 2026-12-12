@@ -7,6 +7,7 @@ summary: "Paint a still image, a video with sound, and text onto a single Canvas
 viewers:
  - Clover
  - Theseus
+ - Daedalus
 topic: 
  - annotation
 ---

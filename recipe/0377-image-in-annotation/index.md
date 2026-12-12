@@ -10,6 +10,7 @@ viewers:
   - Glycerine Viewer
   - Theseus
   - TIFY
+  - Daedalus
 topic:
  - basic
 ---

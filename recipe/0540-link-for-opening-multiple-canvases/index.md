@@ -7,6 +7,7 @@ summary: "Allows users to use Content State API to open two canvases at the same
 viewers:
   - Clover
   - Theseus
+  - Daedalus
 topic:
  - content-state
 ---

@@ -12,6 +12,7 @@ viewers:
 - Theseus
 - TIFY
 - Triiiceratops
+- Daedalus
 topic: structure
 code:
  - iiif-prezi3

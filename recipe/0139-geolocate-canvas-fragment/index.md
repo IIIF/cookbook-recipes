@@ -8,6 +8,7 @@ viewers:
 - Annona
 - Clover
 - Theseus
+- Daedalus
 topic: geo-recipes
 ---
 
