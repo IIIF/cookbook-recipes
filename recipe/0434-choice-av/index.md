@@ -10,6 +10,7 @@ viewers:
  - Ramp
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic:
  - basic
  - AV

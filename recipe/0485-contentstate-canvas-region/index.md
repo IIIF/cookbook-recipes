@@ -8,6 +8,7 @@ viewers:
  - Clover
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic:
  - content-state
 ---

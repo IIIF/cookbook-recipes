@@ -10,6 +10,7 @@ viewers:
   - Theseus
   - TIFY
   - Triiiceratops
+  - Daedalus
 topic:
  - content-state
 ---

@@ -11,6 +11,7 @@ viewers:
  - Aviary
  - Theseus
  - Triiiceratops
+ - Daedalus
 code:
   - iiif-prezi3
 topic:

@@ -12,6 +12,7 @@ viewers:
  - Theseus
  - TIFY
  - Triiiceratops
+ - Daedalus
 topic:
  - image
  - property

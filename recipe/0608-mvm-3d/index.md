@@ -8,6 +8,7 @@ v4-viewers:
  - Voyager
  - Kompakkt
  - Clover
+ - Daedalus
 topic: 
  - basic
  - 3d

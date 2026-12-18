@@ -9,6 +9,7 @@ viewers:
  - Ramp
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic: AV
 code:
  - iiif-prezi3

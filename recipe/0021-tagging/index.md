@@ -13,6 +13,7 @@ viewers:
  - liiive
  - TIFY
  - Triiiceratops
+ - Daedalus
 topic: annotation
 code:
  - iiif-prezi3

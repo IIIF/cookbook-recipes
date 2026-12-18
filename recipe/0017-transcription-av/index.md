@@ -11,6 +11,7 @@ viewers:
  - Aviary
  - Theseus
  - Triiiceratops
+ - Daedalus
 topic: AV
 property: rendering
 code:

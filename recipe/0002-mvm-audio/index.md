@@ -14,12 +14,14 @@ viewers:
  - Glycerine Viewer
  - TIFY
  - Triiiceratops
+ - Daedalus
 v4-viewers:  
  - UV
  - Clover
  - Theseus
  - Aviary
  - Triiiceratops
+ - Daedalus
 topic:
  - basic
  - AV

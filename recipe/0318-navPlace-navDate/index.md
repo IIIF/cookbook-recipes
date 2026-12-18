@@ -8,6 +8,7 @@ summary: "Use navDate together with the navPlace extension to provide geographic
 viewers:
  - Clover
  - Navplace Viewer
+ - Daedalus
 ---
 
 ### Use Case

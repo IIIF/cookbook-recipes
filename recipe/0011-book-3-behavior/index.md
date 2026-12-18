@@ -12,6 +12,7 @@ viewers:
  - id: TIFY
    support: partial
  - Triiiceratops
+ - Daedalus
 topic: property
 property:
  - behavior

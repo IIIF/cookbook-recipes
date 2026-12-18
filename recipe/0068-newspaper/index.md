@@ -11,6 +11,7 @@ viewers:
  - Clover
  - Glycerine Viewer
  - Theseus
+ - Daedalus
 topic:
  - realWorldObject
 ---
