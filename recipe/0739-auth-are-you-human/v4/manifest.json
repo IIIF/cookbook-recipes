@@ -6,7 +6,7 @@
   "id": "{{ id.url }}",
   "type": "Manifest",
   "label": { "en": ["IIIF Auth 2.0 Filtering Out Automated Requests"] },
-  "summary": { "en": ["A manifest simulating a structure using IIIF Auth to allow people to get through but not bots"] },
+  "summary": { "en": ["A manifest using IIIF Auth to simulate allowing people to get through but not bots"] },
   "services": [
     {
       "id": "{{ id.url }}",
