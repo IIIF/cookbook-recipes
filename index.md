@@ -42,6 +42,7 @@ Anyone is welcome to submit a recipe idea or work on implementing a recipe. Advi
 * Simplest Manifest - Audio ([version 3][0002] / [version 4][0002-4])
 * Simplest Manifest - Video ([version 3][0003] / [version 4][0003-4])
 * Simplest Manifest - 3D ([version 4][0608-4])
+* Serving HLS Video Files ([version 3][0257] / [version 4][0257-4])
 * Image and Canvas with Differing Dimensions ([version 3][0004])
 * Support Deep Viewing with Basic Use of a IIIF Image Service ([version 3][0005])
 * Internationalization and Multi-language Values ([version 3][0006])
